@@ -77,7 +77,7 @@ The project explores the following business questions:
 Project 2/
 │
 ├── dataset e commerce sales.csv
-├── project2.ipynb
+├── project2(2).ipynb
 └── README.md ```
 
 ## How to Run
